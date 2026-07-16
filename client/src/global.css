@@ -1,0 +1,59 @@
+:root {
+  color: #10231d;
+  background: #f6fbf8;
+  font-synthesis: none;
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  min-width: 320px;
+  min-height: 100vh;
+  margin: 0;
+  background:
+    radial-gradient(circle at 20% 0%, rgba(16, 185, 129, 0.12), transparent 28rem),
+    linear-gradient(180deg, #f0fdf4 0%, #f6fbf8 28%, #ffffff 100%);
+}
+
+a {
+  color: inherit;
+  text-decoration: none;
+}
+
+form {
+  width: 100%;
+}
+
+.app-page {
+  padding-top: 32px;
+  padding-bottom: 56px;
+}
+
+.app-form {
+  display: grid;
+  gap: 16px;
+}
+
+.metric-card {
+  height: 100%;
+}
+
+.schedule-row {
+  align-items: center;
+  padding: 14px;
+  border: 1px solid rgba(4, 120, 87, 0.12);
+  border-radius: 8px;
+  background: #ffffff;
+}
+
+.slot-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+  gap: 16px;
+  margin-top: 24px;
+}
