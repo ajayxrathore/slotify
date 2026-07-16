@@ -10,7 +10,10 @@ import bookingRoutes from "./routes/bookingRoutes.js";
 import { errorHandler, notFound } from "./middlewares/errorMiddleware.js";
 const app = express();
 
-app.use(cors());
+app.use(cors({
+    origin: "https://slotify-ectx.onrender.com/",
+    credentials: true,
+  }))
 
 app.use(express.json());
 app.use("/api/auth", authRoutes);
