@@ -23,6 +23,9 @@ app.use("/api/services", serviceRoutes);
 app.use("/api/schedules", scheduleRoutes);
 app.use("/api/slots", slotRoutes);
 app.use("/api/bookings", bookingRoutes);
+app.get('/',(req,res)=>{
+  res.send("This server is managed by AJAY RATHORE")
+})
 app.use(notFound);
 app.use(errorHandler);
 export default app;
