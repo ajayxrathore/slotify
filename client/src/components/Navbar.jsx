@@ -34,7 +34,7 @@ function Navbar() {
           >
             <CalendarMonthIcon fontSize="small" />
           </Box>
-          <Typography variant="h6">Slotify</Typography>
+          <Typography variant="h6">Appointly</Typography>
         </Box>
 
         <Button component={Link} to="/shops" startIcon={<StorefrontIcon />}>
