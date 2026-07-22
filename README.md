@@ -1,6 +1,6 @@
-# Slotify
+# BookFlow
 
-Slotify is a MERN stack web application that allows users to browse online shops and book appointments with them easily. It provides a simple and secure booking experience with real-time updates.
+BookFlow is a MERN stack web application that allows users to browse online shops and book appointments with them easily. It provides a simple and secure booking experience with real-time updates.
 
 ## Features
 
@@ -22,7 +22,7 @@ Slotify is a MERN stack web application that allows users to browse online shops
 ## Project Structure
 
 ```
-Slotify/
+BookFlow/
 ├── client/
 ├── server/
 └── README.md
