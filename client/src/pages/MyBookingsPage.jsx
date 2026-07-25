@@ -26,9 +26,12 @@ function MyBookingsPage() {
   const { error, loading, runApi } = useApiFeedback();
 
   const fetchBookings = async () => {
-    const res = await runApi(() => api.get("/bookings/my", getAuthHeaders(token)), {
-      fallbackMessage: "Could not load your bookings.",
-    });
+    const res = await runApi(
+      () => api.get("/bookings/my", getAuthHeaders(token)),
+      {
+        fallbackMessage: "Could not load your bookings.",
+      },
+    );
 
     if (res) {
       setBookings(res.data);
@@ -42,7 +45,7 @@ function MyBookingsPage() {
   const cancelBooking = async (id) => {
     const res = await runApi(
       () => api.put(`/bookings/cancel/${id}`, {}, getAuthHeaders(token)),
-      { fallbackMessage: "Could not cancel this booking." }
+      { fallbackMessage: "Could not cancel this booking." },
     );
 
     if (res) {
@@ -52,7 +55,11 @@ function MyBookingsPage() {
 
   return (
     <PageShell title="My bookings" eyebrow="Appointments">
-      <AppError error={error} title="Booking action failed" onAction={fetchBookings} />
+      <AppError
+        error={error}
+        title="Booking action failed"
+        onAction={fetchBookings}
+      />
 
       {!loading && !error && bookings.length === 0 && (
         <EmptyState
@@ -67,11 +74,17 @@ function MyBookingsPage() {
             <Card>
               <CardContent>
                 <Stack direction="row" justifyContent="space-between" gap={2}>
-                  <Typography variant="h6">{booking.service?.title || "Service"}</Typography>
+                  <Typography variant="h6">
+                    {booking.service?.title || "Service"}
+                  </Typography>
                   <Chip
                     label={booking.status}
-                    color={booking.status === "CONFIRMED" ? "primary" : "default"}
-                    variant={booking.status === "CONFIRMED" ? "filled" : "outlined"}
+                    color={
+                      booking.status === "CONFIRMED" ? "primary" : "default"
+                    }
+                    variant={
+                      booking.status === "CONFIRMED" ? "filled" : "outlined"
+                    }
                   />
                 </Stack>
                 <Typography color="text.secondary" sx={{ mt: 1 }}>
